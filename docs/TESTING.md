@@ -4,7 +4,7 @@ Este documento descreve a estratégia de testes do frontend **fogosaguia-web**, 
 
 ---
 
-## 🧪 Estratégia e Tecnologias de Teste
+## Estratégia e Tecnologias de Teste
 
 Para garantir a qualidade da interface e da lógica de negócio do cliente, adotamos três camadas de teste:
 
@@ -14,7 +14,7 @@ Para garantir a qualidade da interface e da lógica de negócio do cliente, adot
 
 ---
 
-## 🏃 Como Executar os Testes
+## Como Executar os Testes
 
 Os scripts a seguir devem ser executados no terminal a partir da pasta `fogosaguia-web`:
 
@@ -41,7 +41,7 @@ npm run test:e2e
 
 ---
 
-## 📁 Estrutura de Testes Sugerida
+## Estrutura de Testes Sugerida
 
 Os arquivos de teste devem acompanhar o código nas pastas correspondentes utilizando a extensão `.test.tsx` ou `.spec.tsx`:
 
