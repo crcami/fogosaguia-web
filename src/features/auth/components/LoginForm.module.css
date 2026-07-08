@@ -58,7 +58,6 @@
   gap: 4px;
 }
 
-/* ---- PASSWORD ---- */
 .passwordWrapper {
   position: relative;
   display: flex;
@@ -85,7 +84,6 @@
   color: var(--color-text-primary);
 }
 
-/* ---- FORGOT ---- */
 .actions {
   display: flex;
   justify-content: flex-end;
@@ -103,7 +101,6 @@
   color: var(--color-secondary);
 }
 
-/* ---- SUBMIT BUTTON ---- */
 .submitButton {
   margin-top: var(--spacing-sm);
   padding: 13px var(--spacing-md);
@@ -133,7 +130,6 @@
   filter: brightness(0.95);
 }
 
-/* ---- FOOTER ---- */
 .footer {
   margin-top: var(--spacing-lg);
   text-align: center;
