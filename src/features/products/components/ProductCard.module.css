@@ -18,7 +18,6 @@
   border-color: var(--color-border-hover);
 }
 
-/* ---- IMAGE ---- */
 .imageContainer {
   position: relative;
   width: 100%;
@@ -38,7 +37,6 @@
   transform: scale(1.07);
 }
 
-/* Subtle gradient overlay at bottom of image */
 .imageOverlay {
   position: absolute;
   inset: 0;
@@ -55,7 +53,6 @@
   opacity: 1;
 }
 
-/* ---- CATEGORY BADGE ---- */
 .categoryBadge {
   position: absolute;
   top: var(--spacing-sm);
@@ -72,7 +69,6 @@
   z-index: 1;
 }
 
-/* ---- INFO ---- */
 .infoContainer {
   padding: var(--spacing-md) var(--spacing-md) var(--spacing-md);
   display: flex;
@@ -115,7 +111,7 @@
   flex-shrink: 0;
 }
 
-/* ---- BUY BUTTON ---- */
+
 .buyButton {
   display: inline-flex;
   align-items: center;

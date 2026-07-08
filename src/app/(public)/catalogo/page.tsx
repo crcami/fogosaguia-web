@@ -1,7 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { ProductCard, Product } from "@/features/products/components/ProductCard";
+import {
+  ProductCard,
+  Product,
+} from "@/features/products/components/ProductCard";
 import { Sparkles, Flame, Package, Star, Grid3X3 } from "lucide-react";
 import styles from "./page.module.css";
 
@@ -10,14 +13,16 @@ const MOCK_PRODUCTS: Product[] = [
     id: 1,
     name: "Kit Foguetes Estelares",
     price: 150.0,
-    imageUrl: "https://placehold.co/480x360/1a1a1e/EA580C?text=Foguetes+Estelares",
+    imageUrl:
+      "https://placehold.co/480x360/1a1a1e/EA580C?text=Foguetes+Estelares",
     category: "Kits",
   },
   {
     id: 2,
     name: "Bateria 100 Tiros Coloridos",
     price: 450.0,
-    imageUrl: "https://placehold.co/480x360/1a1a1e/F59E0B?text=Bateria+100+Tiros",
+    imageUrl:
+      "https://placehold.co/480x360/1a1a1e/F59E0B?text=Bateria+100+Tiros",
     category: "Baterias",
   },
   {
@@ -38,14 +43,16 @@ const MOCK_PRODUCTS: Product[] = [
     id: 5,
     name: "Baterias Noturnas Premium",
     price: 380.0,
-    imageUrl: "https://placehold.co/480x360/1a1a1e/EA580C?text=Baterias+Noturnas",
+    imageUrl:
+      "https://placehold.co/480x360/1a1a1e/EA580C?text=Baterias+Noturnas",
     category: "Baterias",
   },
   {
     id: 6,
     name: "Chuveiro Dourado Grande",
     price: 95.0,
-    imageUrl: "https://placehold.co/480x360/1a1a1e/F59E0B?text=Chuveiro+Dourado",
+    imageUrl:
+      "https://placehold.co/480x360/1a1a1e/F59E0B?text=Chuveiro+Dourado",
     category: "Lançamentos",
   },
 ];
@@ -67,7 +74,6 @@ export default function CatalogoPage() {
 
   return (
     <div className={styles.container}>
-      {/* Page Header */}
       <header className={styles.pageHeader}>
         <div className={styles.headerBadge}>
           <Star size={14} strokeWidth={2} />
@@ -77,11 +83,11 @@ export default function CatalogoPage() {
           Nossa <span className={styles.highlight}>Coleção</span>
         </h1>
         <p className={styles.subtitle}>
-          Explore fogos de artifício premium para tornar cada momento inesquecível.
+          Explore fogos de artifício premium para tornar cada momento
+          inesquecível.
         </p>
       </header>
 
-      {/* Category Navigation */}
       <nav className={styles.categoryNav} aria-label="Filtrar por categoria">
         <div className={styles.categoryScroll}>
           {CATEGORIES.map(({ key, label, icon: Icon }) => (
@@ -103,7 +109,6 @@ export default function CatalogoPage() {
         </div>
       </nav>
 
-      {/* Products Grid */}
       <div className={styles.grid}>
         {filtered.map((product) => (
           <ProductCard key={product.id} product={product} />

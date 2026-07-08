@@ -8,7 +8,6 @@
   gap: var(--spacing-2xl);
 }
 
-/* ---- PAGE HEADER ---- */
 .pageHeader {
   text-align: center;
   display: flex;
@@ -54,7 +53,6 @@
   line-height: 1.6;
 }
 
-/* ---- CATEGORY NAV ---- */
 .categoryNav {
   width: 100%;
 }
@@ -128,7 +126,6 @@
   color: var(--color-text-secondary);
 }
 
-/* ---- PRODUCTS GRID ---- */
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -141,7 +138,7 @@
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* ---- EMPTY STATE ---- */
+
 .empty {
   display: flex;
   flex-direction: column;
@@ -157,7 +154,7 @@
   opacity: 0.5;
 }
 
-/* ---- RESPONSIVE ---- */
+
 @media (max-width: 768px) {
   .container {
     padding: var(--spacing-xl) var(--spacing-md) var(--spacing-2xl);
