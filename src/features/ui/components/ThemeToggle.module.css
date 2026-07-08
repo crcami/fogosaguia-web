@@ -40,7 +40,6 @@
   transition: transform var(--transition-base), box-shadow var(--transition-base);
 }
 
-/* When light theme: slide thumb to the right */
 [data-theme="light"] .thumb {
   transform: translateX(24px);
 }

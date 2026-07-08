@@ -1,20 +1,12 @@
-/* =========================================================
-   FOGOS AGUIA — Design Tokens
-   Dual theme: [data-theme="dark"] (default) | [data-theme="light"]
-   Primary: Amber #F59E0B | Orange #EA580C
-   ========================================================= */
 
-/* ---------- DARK THEME (default) ---------- */
 :root,
 [data-theme="dark"] {
-  /* Background */
   --color-background: #0A0A0B;
   --color-surface: #141416;
   --color-surface-2: #1C1C1F;
   --color-surface-hover: #242428;
   --color-surface-transparent: rgba(20, 20, 22, 0.7);
 
-  /* Primary Palette — Amber / Orange */
   --color-primary: #EA580C;
   --color-primary-light: #FB923C;
   --color-primary-hover: #C2410C;
@@ -22,29 +14,23 @@
   --color-secondary-light: #FCD34D;
   --color-secondary-hover: #D97706;
 
-  /* Accent glow */
   --color-glow-primary: rgba(234, 88, 12, 0.35);
   --color-glow-secondary: rgba(245, 158, 11, 0.30);
 
-  /* Gradients */
   --gradient-primary: linear-gradient(135deg, #EA580C 0%, #F59E0B 100%);
   --gradient-primary-reverse: linear-gradient(135deg, #F59E0B 0%, #EA580C 100%);
   --gradient-hero: linear-gradient(135deg, #EA580C 0%, #F59E0B 60%, #FCD34D 100%);
   --gradient-glass: linear-gradient(135deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.02) 100%);
   --gradient-surface: linear-gradient(180deg, #141416 0%, #0A0A0B 100%);
 
-  /* Text */
   --color-text-primary: #F9FAFB;
   --color-text-secondary: #D1D5DB;
   --color-text-muted: #6B7280;
   --color-text-placeholder: #4B5563;
 
-  /* Borders */
   --color-border: rgba(255, 255, 255, 0.08);
   --color-border-hover: rgba(245, 158, 11, 0.4);
   --border-glass: 1px solid rgba(255, 255, 255, 0.08);
-
-  /* Shadows */
   --shadow-sm: 0 1px 4px rgba(0,0,0,0.5);
   --shadow-md: 0 4px 16px rgba(0,0,0,0.6);
   --shadow-lg: 0 8px 32px rgba(0,0,0,0.7);
@@ -52,7 +38,6 @@
   --shadow-glow: 0 0 24px rgba(234, 88, 12, 0.4);
   --shadow-glow-amber: 0 0 24px rgba(245, 158, 11, 0.4);
 
-  /* Sidebar */
   --color-sidebar-bg: #0F0F11;
   --color-sidebar-border: rgba(255,255,255,0.06);
   --color-sidebar-item-hover: rgba(245, 158, 11, 0.08);
@@ -60,46 +45,41 @@
   --color-sidebar-item-active-text: #FB923C;
 }
 
-/* ---------- LIGHT THEME ---------- */
+
 [data-theme="light"] {
-  /* Background */
   --color-background: #FAFAF8;
   --color-surface: #FFFFFF;
   --color-surface-2: #F5F3EF;
   --color-surface-hover: #EDE9E0;
   --color-surface-transparent: rgba(255, 255, 255, 0.85);
-
-  /* Primary Palette — same amber/orange, slightly deeper */
   --color-primary: #EA580C;
   --color-primary-light: #FB923C;
   --color-primary-hover: #C2410C;
   --color-secondary: #D97706;
   --color-secondary-light: #F59E0B;
   --color-secondary-hover: #B45309;
-
-  /* Accent glow */
   --color-glow-primary: rgba(234, 88, 12, 0.20);
   --color-glow-secondary: rgba(217, 119, 6, 0.20);
 
-  /* Gradients */
+  
   --gradient-primary: linear-gradient(135deg, #EA580C 0%, #F59E0B 100%);
   --gradient-primary-reverse: linear-gradient(135deg, #F59E0B 0%, #EA580C 100%);
   --gradient-hero: linear-gradient(135deg, #EA580C 0%, #F59E0B 60%, #FCD34D 100%);
   --gradient-glass: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.6) 100%);
   --gradient-surface: linear-gradient(180deg, #FFFFFF 0%, #FAFAF8 100%);
 
-  /* Text */
+  
   --color-text-primary: #111111;
   --color-text-secondary: #374151;
   --color-text-muted: #6B7280;
   --color-text-placeholder: #9CA3AF;
 
-  /* Borders */
+  
   --color-border: rgba(0, 0, 0, 0.08);
   --color-border-hover: rgba(234, 88, 12, 0.4);
   --border-glass: 1px solid rgba(0, 0, 0, 0.08);
 
-  /* Shadows */
+  
   --shadow-sm: 0 1px 4px rgba(0,0,0,0.08);
   --shadow-md: 0 4px 16px rgba(0,0,0,0.1);
   --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
@@ -107,7 +87,6 @@
   --shadow-glow: 0 0 24px rgba(234, 88, 12, 0.25);
   --shadow-glow-amber: 0 0 24px rgba(245, 158, 11, 0.25);
 
-  /* Sidebar */
   --color-sidebar-bg: #FFFFFF;
   --color-sidebar-border: rgba(0,0,0,0.08);
   --color-sidebar-item-hover: rgba(245, 158, 11, 0.08);
@@ -115,9 +94,8 @@
   --color-sidebar-item-active-text: #C2410C;
 }
 
-/* ---------- SHARED TOKENS (theme-independent) ---------- */
+
 :root {
-  /* Spacing scale */
   --spacing-xs: 0.25rem;
   --spacing-sm: 0.5rem;
   --spacing-md: 1rem;
@@ -126,7 +104,6 @@
   --spacing-2xl: 3rem;
   --spacing-3xl: 4rem;
 
-  /* Border radius */
   --radius-xs: 0.25rem;
   --radius-sm: 0.375rem;
   --radius-md: 0.5rem;
@@ -135,15 +112,12 @@
   --radius-2xl: 1.5rem;
   --radius-full: 9999px;
 
-  /* Font */
   --font-sans: var(--font-outfit), 'Outfit', 'Inter', sans-serif;
 
-  /* Transitions */
   --transition-fast: 0.15s ease;
   --transition-base: 0.25s ease;
   --transition-slow: 0.4s ease;
 
-  /* Z-index scale */
   --z-base: 1;
   --z-dropdown: 100;
   --z-sticky: 200;
