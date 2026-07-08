@@ -1,0 +1,135 @@
+.loginPage {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--color-background);
+}
+
+
+.imageColumn {
+  display: none;
+  position: relative;
+  width: 50%;
+  background-color: #000;
+  overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+  .imageColumn {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: var(--spacing-2xl);
+  }
+}
+
+.bgImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.85;
+}
+
+.imageOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(10, 10, 11, 0.05) 0%,
+    rgba(10, 10, 11, 0.65) 100%
+  );
+  z-index: 1;
+}
+
+.branding {
+  position: relative;
+  z-index: 10;
+}
+
+.logoSub {
+  font-size: 1rem;
+  color: var(--color-secondary-light);
+  font-weight: 500;
+  margin-top: var(--spacing-sm);
+  letter-spacing: 0.04em;
+}
+
+
+.formColumn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xl);
+  position: relative;
+  background: var(--color-background);
+  transition: background var(--transition-slow);
+}
+
+@media (min-width: 1024px) {
+  .formColumn {
+    width: 50%;
+  }
+}
+
+.formColumn::before {
+  content: "";
+  position: absolute;
+  top: -200px;
+  right: -200px;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(234, 88, 12, 0.07) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.formWrapper {
+  width: 100%;
+  max-width: 440px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-2xl);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-lg);
+  position: relative;
+}
+
+.formHeader {
+  margin-bottom: var(--spacing-xl);
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-xs);
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}
+
+.fadeIn {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
