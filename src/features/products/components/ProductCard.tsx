@@ -1,4 +1,3 @@
-import { ShoppingBag } from "lucide-react";
 import styles from "./ProductCard.module.css";
 
 export interface Product {
@@ -7,6 +6,7 @@ export interface Product {
   price: number;
   imageUrl: string;
   category: string;
+  details: string;
 }
 
 interface ProductCardProps {
@@ -28,18 +28,28 @@ export function ProductCard({ product }: ProductCardProps) {
           className={styles.image}
           loading="lazy"
         />
-        <span className={styles.categoryBadge}>{product.category}</span>
+        <div className={styles.categoryBadge}>
+          <span className={styles.badgeLine} />
+          <span className={styles.badgeText}>
+            {product.category.toUpperCase()}
+          </span>
+        </div>
         <div className={styles.imageOverlay} />
       </div>
 
       <div className={styles.infoContainer}>
-        <h3 className={styles.name}>{product.name}</h3>
+        <h3 className={styles.name}>{product.name.toUpperCase()}</h3>
+        <p className={styles.details}>{product.details}</p>
 
         <div className={styles.footer}>
           <p className={styles.price}>{formattedPrice}</p>
-          <button className={styles.buyButton} aria-label={`Ver detalhes de ${product.name}`}>
-            <ShoppingBag size={16} strokeWidth={2} />
-            Ver Detalhes
+          <button
+            className={styles.buyButton}
+            aria-label={`Comprar ${product.name}`}
+          >
+            <span className={styles.bracket}>[</span>
+            <span className={styles.btnText}>COMPRAR</span>
+            <span className={styles.bracket}>]</span>
           </button>
         </div>
       </div>

@@ -304,3 +304,283 @@
   }
 }
 
+/* Cyberpunk Expandable Search Bar Components */
+.searchContainer {
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 4px;
+  border-radius: 4px;
+  transition: all var(--transition-base);
+  max-width: 36px;
+  width: 36px;
+  position: relative;
+  overflow: visible;
+  margin-left: 1rem;
+}
+
+.tooltip {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 50%;
+  transform: translateX(-50%) translateY(-4px);
+  background: rgba(10, 10, 12, 0.95);
+  border: 1px solid #ea580c;
+  box-shadow: 0 0 10px rgba(234, 88, 12, 0.35);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 6px 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 1000;
+}
+
+.tooltip::after {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 4px;
+  border-style: solid;
+  border-color: transparent transparent #ea580c transparent;
+}
+
+.searchContainer:hover:not(.searchExpanded) .tooltip {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.searchExpanded {
+  max-width: 200px;
+  width: 200px;
+  background: rgba(10, 10, 12, 0.65);
+  border-color: rgba(234, 88, 12, 0.3);
+  padding: 6px 10px;
+  box-shadow: 0 0 10px rgba(234, 88, 12, 0.15);
+  gap: 6px;
+}
+
+.searchExpanded:focus-within {
+  border-color: #ea580c;
+  box-shadow: 0 0 12px rgba(234, 88, 12, 0.35);
+}
+
+.searchIconBtn {
+  background: transparent;
+  border: none;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  transition: color var(--transition-fast);
+}
+
+.searchIconBtn:hover {
+  color: #ea580c;
+}
+
+.searchExpanded .searchIconBtn {
+  color: #ea580c;
+}
+
+.searchInput {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-family: var(--font-sans);
+  letter-spacing: 0.08em;
+  width: 0;
+  opacity: 0;
+  transition: all var(--transition-base);
+  text-transform: uppercase;
+  padding: 0;
+}
+
+.searchExpanded .searchInput {
+  width: 100%;
+  opacity: 1;
+  padding-right: 4px;
+}
+
+.searchInput::placeholder {
+  color: rgba(255, 255, 255, 0.25);
+  font-weight: 600;
+}
+
+.mobileSearchContainer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(20, 20, 24, 0.85);
+  border: 1px solid rgba(234, 88, 12, 0.3);
+  padding: 10px 16px;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.mobileSearchInput {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-size: 0.9375rem;
+  font-family: var(--font-sans);
+  letter-spacing: 0.08em;
+  width: 100%;
+  text-transform: uppercase;
+}
+
+.mobileSearchInput::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+  font-weight: 600;
+}
+
+/* Footer Social Icons & Wrappers */
+.footerIconWrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footerIconLink {
+  color: rgba(255, 255, 255, 0.35);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.footerIconLink:hover {
+  transform: translateY(-2px);
+}
+
+.footerIconLink[aria-label="Instagram"]:hover {
+  color: #ea580c; /* brand orange */
+}
+
+.footerIconLink[aria-label="WhatsApp"]:hover {
+  color: #f59e0b; /* brand yellow/amber */
+}
+
+/* Footer Tooltips */
+.footerTooltip {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  background: rgba(10, 10, 12, 0.95);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 5px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 100;
+}
+
+.footerTooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 4px;
+  border-style: solid;
+}
+
+.instagramTooltip {
+  border: 1px solid #ea580c;
+  box-shadow: 0 0 8px rgba(234, 88, 12, 0.35);
+}
+
+.instagramTooltip::after {
+  border-color: #ea580c transparent transparent transparent;
+}
+
+.whatsappTooltip {
+  border: 1px solid #f59e0b;
+  box-shadow: 0 0 8px rgba(245, 158, 11, 0.35);
+}
+
+.whatsappTooltip::after {
+  border-color: #f59e0b transparent transparent transparent;
+}
+
+.footerIconWrapper:hover .footerTooltip {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Floating WhatsApp Button styled in brand colors */
+.floatWhatsApp {
+  position: fixed;
+  bottom: 80px; /* Moved higher up */
+  right: 24px;
+  z-index: var(--z-overlay);
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #EA580C 0%, #F59E0B 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(234, 88, 12, 0.4);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast);
+  cursor: pointer;
+  position: fixed;
+}
+
+.floatWhatsApp:hover {
+  transform: scale(1.08) translateY(-2px);
+  box-shadow: 0 8px 24px rgba(234, 88, 12, 0.6);
+  background: linear-gradient(135deg, #F59E0B 0%, #EA580C 100%);
+}
+
+.floatTooltip {
+  position: absolute;
+  right: calc(100% + 14px);
+  top: 50%;
+  transform: translateY(-50%) translateX(8px);
+  background: rgba(10, 10, 12, 0.95);
+  border: 1px solid #ea580c;
+  box-shadow: 0 0 10px rgba(234, 88, 12, 0.35);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 6px 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  text-transform: uppercase;
+}
+
+.floatWhatsApp:hover .floatTooltip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+

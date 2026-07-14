@@ -35,7 +35,7 @@ export default function HomePage() {
 
   return (
     <>
-      <div className={styles.landingContainer}>
+      <div className={`${styles.landingContainer} ${isAnimating ? styles.fadeOutContent : ""}`}>
         <div className={styles.eagleWrapper}>
           <Image
             src="/background-home.png"
