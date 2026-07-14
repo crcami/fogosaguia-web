@@ -1,0 +1,36 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: #050506;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  user-select: none;
+  pointer-events: all;
+}
+
+.fadeOut {
+  animation: fadeOutBlast 0.4s cubic-bezier(0.85, 0, 0.15, 1) forwards;
+}
+
+@keyframes fadeOutBlast {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0px);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.04);
+    filter: blur(3px);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.18);
+    filter: blur(12px);
+    pointer-events: none;
+    visibility: hidden;
+  }
+}
